@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------
+   Design tokens. Hex values are the source of truth; the -rgb triplets
+   let Tailwind apply opacity modifiers (e.g. bg-primary/10).
+   ------------------------------------------------------------------ */
+:root {
+  --primary: #0284c7;
+  --primary-rgb: 2 132 199;
+  --primary-foreground: #ffffff;
+  --primary-foreground-rgb: 255 255 255;
+  /* Darker sibling of --primary for small accent TEXT on light backgrounds (AA 4.5:1) */
+  --primary-text: #0369a1;
+  --primary-text-rgb: 3 105 161;
+
+  --ink: #121212;
+  --ink-rgb: 18 18 18;
+  --paper: #fff8f1;
+  --paper-rgb: 255 248 241;
+  --surface: #ffffff;
+  --surface-rgb: 255 255 255;
+  --muted: #6b6b6b;
+  --muted-rgb: 107 107 107;
+  --border: rgba(18, 18, 18, 0.12);
+  --success: #1f9d55;
+  --success-rgb: 31 157 85;
+  --danger: #d93025;
+  --danger-rgb: 217 48 37;
+
+  /* Always-dark panels (footer, lead form) */
+  --inverse: #151515;
+  --inverse-rgb: 21 21 21;
+  --inverse-foreground: #fff8f1;
+  --inverse-foreground-rgb: 255 248 241;
+
+  --header-h: 72px;
+  color-scheme: light;
+}
+
+.dark {
+  --primary-text: #ff6b4f;
+  --primary-text-rgb: 255 107 79;
+
+  --ink: #f5f1ea;
+  --ink-rgb: 245 241 234;
+  --paper: #0e0e0e;
+  --paper-rgb: 14 14 14;
+  --surface: #171717;
+  --surface-rgb: 23 23 23;
+  --muted: #a3a3a3;
+  --muted-rgb: 163 163 163;
+  --border: rgba(255, 255, 255, 0.14);
+  --success: #3ccf80;
+  --success-rgb: 60 207 128;
+  --danger: #ff6b61;
+  --danger-rgb: 255 107 97;
+
+  --inverse: #1b1b1b;
+  --inverse-rgb: 27 27 27;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-h) + 16px);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper font-sans text-body text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-bold;
+  }
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  .outline-text {
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgb(var(--ink-rgb));
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Range input styled to the brand */
+  .range {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 8px;
+    border-radius: 999px;
+    background: linear-gradient(
+      to right,
+      var(--primary) 0%,
+      var(--primary) var(--fill, 50%),
+      rgb(var(--ink-rgb) / 0.14) var(--fill, 50%),
+      rgb(var(--ink-rgb) / 0.14) 100%
+    );
+    cursor: pointer;
+  }
+  .range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 26px;
+    width: 26px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 3px solid var(--primary);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.15s ease;
+  }
+  .range::-webkit-slider-thumb:hover {
+    transform: scale(1.1);
+  }
+  .range::-moz-range-thumb {
+    height: 22px;
+    width: 22px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 3px solid var(--primary);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+}

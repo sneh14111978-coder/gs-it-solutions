@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="16" fill="#061A14"/>
+  <!-- PCB Grid Pattern -->
+  <rect x="120" y="70" width="360" height="260" rx="12" fill="#064E3B" stroke="#059669" stroke-width="3"/>
+  <!-- Circuit traces -->
+  <path d="M150 110 h60 l30 30 v50 l-20 20 h-70" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+  <path d="M380 110 h-50 l-30 30 v40 l30 30 h50" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+  <path d="M220 280 v-40 l30 -30 h100 v30" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+  <!-- BGA Processor Chip -->
+  <rect x="250" y="150" width="100" height="100" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="3"/>
+  <rect x="270" y="170" width="60" height="60" rx="4" fill="#1E293B"/>
+  <text x="300" y="205" fill="#FBBF24" font-size="12" font-family="sans-serif" font-weight="bold" text-anchor="middle">BGA CHIP</text>
+  <!-- Solder Pad Nodes -->
+  <circle cx="150" cy="110" r="4" fill="#FBBF24"/>
+  <circle cx="380" cy="110" r="4" fill="#FBBF24"/>
+  <circle cx="220" cy="280" r="4" fill="#34D399"/>
+  <!-- Diagnostic Badge -->
+  <rect x="400" y="40" width="150" height="32" rx="16" fill="#059669" fill-opacity="0.25" stroke="#34D399"/>
+  <text x="475" y="61" fill="#34D399" font-size="11" font-family="sans-serif" font-weight="bold" text-anchor="middle">CHIP-LEVEL SERVICE</text>
+</svg>

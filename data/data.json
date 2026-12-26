@@ -1,0 +1,469 @@
+{
+  "shop": {
+    "name": "GS IT SOLUTIONS",
+    "legalName": "G S IT Solution",
+    "tagline": "Complete Laptop, Desktop, IT Hardware & CCTV Security Solutions",
+    "subTagline": "Sales · Chip-Level Repair · Custom PC Assembly · CCTV Installation in Sola, Ahmedabad",
+    "description": "Your trusted IT hardware service center in Ahmedabad. Specializing in high-performance refurbished laptops, chip-level motherboard repairs, same-day screen & battery replacement, custom gaming rigs, and enterprise CCTV surveillance.",
+    "phone": "+91 83200 99540",
+    "phoneDisplay": "+91 83200 99540",
+    "phoneRaw": "+918320099540",
+    "whatsappNumber": "918320099540",
+    "whatsappDisplay": "+91 83200 99540",
+    "email": "info@gsitsolutions.in",
+    "emailNote": "TODO: Replace with shop official email",
+    "address": "FF-5, Block-B, SUNDARAM BUNGLOWS, Science City Rd, opp. ASTMANGAL MAHADEV MANDIR, Sola",
+    "fullAddress": "FF-5, Block-B, SUNDARAM BUNGLOWS, Science City Rd, opp. ASTMANGAL MAHADEV MANDIR, Sola, Ahmedabad, Gujarat 380060",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "pincode": "380060",
+    "country": "India",
+    "landmark": "opp. ASTMANGAL MAHADEV MANDIR, Sola",
+    "mapUrl": "https://maps.google.com/?q=FF-5+Block-B+Sundaram+Bunglows+Science+City+Road+opp+Astmangal+Mahadev+Mandir+Sola+Ahmedabad+380060",
+    "mapEmbedQuery": "FF-5, Block-B, SUNDARAM BUNGLOWS, Science City Rd, opp. ASTMANGAL MAHADEV MANDIR, Sola, Ahmedabad, Gujarat 380060",
+    "hours": {
+      "weekdays": "Monday – Saturday: 10:00 AM – 8:00 PM",
+      "sunday": "Sunday: Closed (Emergency on-call available)",
+      "lunchBreak": "Open continuously"
+    },
+    "rating": 4.8,
+    "reviewCount": 184,
+    "yearEstablished": "2018",
+    "yearsInService": "8+",
+    "repairsCompleted": "4,500+",
+    "social": {
+      "whatsapp": "https://wa.me/918320099540",
+      "googleMaps": "https://maps.google.com/?q=FF-5+Block-B+Sundaram+Bunglows+Science+City+Road+opp+Astmangal+Mahadev+Mandir+Sola+Ahmedabad+380060",
+      "facebook": "https://facebook.com/gsitsolutions.ahmedabad",
+      "instagram": "https://instagram.com/gsitsolutions.ahm"
+    }
+  },
+  "nav": [
+    { "label": "Home", "href": "#hero" },
+    { "label": "Products & Services", "href": "#products" },
+    { "label": "Offers", "href": "#offers" },
+    { "label": "About", "href": "#about" },
+    { "label": "Reviews", "href": "#testimonials" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "trustHighlights": [
+    { "icon": "Clock", "title": "Same-Day Service", "desc": "Screen, battery, and SSD upgrades fitted in under 2 hours" },
+    { "icon": "ShieldCheck", "title": "90-Day Warranty", "desc": "Peace of mind with warranty on all chip-level repairs & parts" },
+    { "icon": "Cpu", "title": "100% Genuine Parts", "desc": "OEM certified displays, batteries, adaptors and NVMe SSDs" },
+    { "icon": "Wrench", "title": "Free Diagnostic", "desc": "No-fix-no-fee policy with honest upfront pricing estimate" }
+  ],
+  "categories": [
+    "All",
+    "Laptops & MacBooks",
+    "Desktop & Custom PC",
+    "Repairs & Upgrades",
+    "CCTV & Security",
+    "Peripherals & Accessories"
+  ],
+  "products": [
+    {
+      "id": "refurb-business-laptop",
+      "name": "Certified Refurbished Business Laptops (Dell / HP / Lenovo)",
+      "category": "Laptops & MacBooks",
+      "price": "₹19,500",
+      "originalPrice": "₹55,000",
+      "priceUnit": "starting",
+      "badge": "Best Seller",
+      "image": "/assets/laptop-business.svg",
+      "shortDescription": "Grade-A tested corporate business laptops with Core i5/i7, high-speed SSD, and fresh Windows 11 Pro.",
+      "fullDescription": "Perfect for students, chartered accountants, offices, and developers. Every laptop passes a rigorous 28-point hardware test including battery health, motherboard thermals, display quality, and keyboard response. Includes original power adapter and warranty.",
+      "features": [
+        "Intel Core i5 / Core i7 (8th to 11th Gen)",
+        "8GB or 16GB High-Speed DDR4 RAM",
+        "256GB / 512GB Fast M.2 NVMe SSD",
+        "14-inch or 15.6-inch Full HD Anti-Glare Display",
+        "Up to 3-4 Hours Tested Battery Backup",
+        "Fresh Genuine Windows 11 + MS Office Pre-installed"
+      ],
+      "specs": [
+        { "label": "Condition", "value": "Grade-A Certified Refurbished" },
+        { "label": "Brands", "value": "Dell Latitude, Lenovo ThinkPad, HP EliteBook" },
+        { "label": "Warranty", "value": "3 to 6 Months Shop Warranty" },
+        { "label": "Accessories", "value": "Original Charger + Free Laptop Bag" }
+      ],
+      "turnaround": "Ready in Stock (Visit Shop / Same-Day Delivery in Ahmedabad)",
+      "warranty": "Up to 6 Months Warranty",
+      "whatsappMessage": "Hello GS IT Solutions, I am interested in purchasing a Certified Refurbished Business Laptop (starting ₹19,500). Please share current available models and configurations."
+    },
+    {
+      "id": "custom-gaming-workstation-pc",
+      "name": "Custom Gaming & Video Editing PC Assembly",
+      "category": "Desktop & Custom PC",
+      "price": "₹42,000",
+      "originalPrice": "₹48,000",
+      "priceUnit": "starting build",
+      "badge": "Custom Built",
+      "image": "/assets/custom-pc.svg",
+      "shortDescription": "Tailored desktop assemblies for 4K video editing, 3D architecture rendering, and high-FPS 1080p/1440p gaming.",
+      "fullDescription": "Built to your exact budget and workload requirements. We configure Intel 12th/13th/14th Gen or AMD Ryzen 5/7/9 processors with NVIDIA RTX 3060/4060 graphics cards, optimal airflow cabinets, gold-rated PSUs, and neat cable management.",
+      "features": [
+        "Choice of Intel Core i5/i7/i9 or AMD Ryzen 5000/7000/9000",
+        "Dedicated NVIDIA RTX 3060 / 4060 / 4070 or AMD Radeon GPUs",
+        "16GB / 32GB 3200MHz DDR4 or 6000MHz DDR5 RAM",
+        "Gen4 NVMe SSD with 5000+ MB/s read speeds",
+        "RGB Tempered Glass Cabinets with 4x ARGB Fans",
+        "Stress-tested with 3DMark and Cinebench prior to delivery"
+      ],
+      "specs": [
+        { "label": "Assembly Time", "value": "24 to 48 Hours" },
+        { "label": "Warranty", "value": "3 Years Brand Warranty on Components" },
+        { "label": "Cooling", "value": "High-efficiency Air or Liquid AIO" },
+        { "label": "Cable Management", "value": "Professional Clean Routing" }
+      ],
+      "turnaround": "Built & tested in 24-48 Hours",
+      "warranty": "3 Years Component Warranty",
+      "whatsappMessage": "Hello GS IT Solutions, I want to get a Custom Gaming / Workstation PC assembled with a budget of ₹42,000+. Please provide a component quotation."
+    },
+    {
+      "id": "motherboard-chip-level-repair",
+      "name": "Chip-Level Motherboard Repair (Laptop & Desktop)",
+      "category": "Repairs & Upgrades",
+      "price": "₹1,200",
+      "originalPrice": "₹1,800",
+      "priceUnit": "starting",
+      "badge": "Expert Service",
+      "image": "/assets/motherboard-repair.svg",
+      "shortDescription": "Advanced BGA rework, short-circuit diagnostics, water damage recovery, and display IC repair without costly board replacement.",
+      "fullDescription": "Don't spend ₹15,000+ replacing your entire motherboard. Our skilled technicians in Sola diagnose power IC faults, charging issues, BIOS corruption, dead laptops, and capacitor shorts using specialized oscilloscopes and micro-soldering stations.",
+      "features": [
+        "No-Power / Dead laptop power rail diagnosis",
+        "Liquid and water spillage chemical cleaning and corrosion repair",
+        "Graphic chip / BGA rework and reballing",
+        "Charging section & DC jack replacement",
+        "Corrupted BIOS chip desoldering & re-programming",
+        "No-Fix No-Fee policy (Free diagnosis)"
+      ],
+      "specs": [
+        { "label": "Diagnostic Cost", "value": "100% Free if repaired" },
+        { "label": "Success Rate", "value": "Over 92% recovery rate" },
+        { "label": "Equipment", "value": "Infrared BGA Rework Station & Thermal Cam" },
+        { "label": "Testing", "value": "Full 4-hour burn-in stress test" }
+      ],
+      "turnaround": "24 to 48 Hours",
+      "warranty": "90 Days Service Warranty",
+      "whatsappMessage": "Hello GS IT Solutions, my laptop/desktop has a motherboard/power issue. I need chip-level diagnosis and repair."
+    },
+    {
+      "id": "laptop-screen-replacement",
+      "name": "Original Laptop Screen & Display Replacement",
+      "category": "Repairs & Upgrades",
+      "price": "₹2,800",
+      "originalPrice": "₹3,500",
+      "priceUnit": "starting",
+      "badge": "Same Day",
+      "image": "/assets/screen-replacement.svg",
+      "shortDescription": "Genuine OEM LED/IPS displays for Dell, HP, Lenovo, ASUS, Acer & MacBook. Free fitting in 60 minutes.",
+      "fullDescription": "Cracked screen, horizontal lines, flickering display, or black screen? We maintain stock of 11.6\", 14.0\", 15.6\", and 16.0\" HD, Full HD (1080p), 144Hz gaming panels, and slim 30-pin/40-pin connectors. Replaced right in front of you.",
+      "features": [
+        "100% Brand New Grade-A IPS and LED panels",
+        "Full HD 1920x1080 Anti-Glare and glossy options",
+        "High refresh rate 120Hz / 144Hz panels for gaming laptops",
+        "Precision installation with intact hinges and bezel alignment",
+        "MacBook Air / Pro display assembly replacement available",
+        "Zero dead pixel guarantee"
+      ],
+      "specs": [
+        { "label": "Turnaround", "value": "30 to 60 Minutes" },
+        { "label": "Fitting Charge", "value": "FREE with Screen Purchase" },
+        { "label": "Brands Supported", "value": "Dell, HP, Lenovo, Acer, ASUS, Apple" },
+        { "label": "Warranty", "value": "6 Months Replacement Warranty" }
+      ],
+      "turnaround": "Fitted in 30-60 Minutes",
+      "warranty": "6 Months Warranty",
+      "whatsappMessage": "Hello GS IT Solutions, my laptop screen is damaged. Model name/number: [Enter Model]. Please quote the screen replacement cost."
+    },
+    {
+      "id": "ssd-ram-speed-boost",
+      "name": "SSD & RAM Performance Speed Upgrade",
+      "category": "Repairs & Upgrades",
+      "price": "₹1,499",
+      "originalPrice": "₹2,200",
+      "priceUnit": "starting",
+      "badge": "Popular",
+      "image": "/assets/ssd-ram-upgrade.svg",
+      "shortDescription": "Transform slow laptops into lightning-fast machines. Boot in 10 seconds with NVMe SSD and RAM expansion.",
+      "fullDescription": "Is your laptop hanging, freezing, or taking 5 minutes to start? Upgrading your mechanical hard drive to a solid-state drive (SSD) speeds up boot times and multitasking by up to 10x. We clone your existing Windows, apps, and files so you lose nothing.",
+      "features": [
+        "Top tier SSDs: Kingston, Crucial, Western Digital, Samsung",
+        "Capacities: 256GB, 512GB, 1TB, 2TB (SATA & NVMe Gen3/Gen4)",
+        "DDR3, DDR4 (3200MHz), and DDR5 (4800/5600MHz) RAM modules",
+        "Free complete data and Windows cloning (No file loss)",
+        "Free interior dust cleaning and processor thermal paste replacement",
+        "Noticeable 10x speed boost immediately"
+      ],
+      "specs": [
+        { "label": "Installation Time", "value": "Under 2 Hours" },
+        { "label": "Data Safety", "value": "100% Intact Cloning" },
+        { "label": "SSD Warranty", "value": "3 to 5 Years Brand Warranty" },
+        { "label": "Complimentary", "value": "Thermal Paste Cleaning" }
+      ],
+      "turnaround": "Done in 1-2 Hours",
+      "warranty": "3-5 Years Brand Warranty",
+      "whatsappMessage": "Hello GS IT Solutions, I want to upgrade my laptop with SSD and RAM for faster speed. Please share pricing and time required."
+    },
+    {
+      "id": "cctv-camera-security-kit",
+      "name": "Hikvision & CP Plus CCTV Surveillance Setup",
+      "category": "CCTV & Security",
+      "price": "₹12,999",
+      "originalPrice": "₹15,500",
+      "priceUnit": "4-cam complete kit",
+      "badge": "Special Offer",
+      "image": "/assets/cctv-system.svg",
+      "shortDescription": "Complete 4-Camera HD / IP security system with DVR/NVR, 1TB hard drive, night vision, and mobile live viewing.",
+      "fullDescription": "Secure your home, shop, clinic, or warehouse in Ahmedabad. Package includes 2 indoor dome cameras, 2 weatherproof outdoor bullet cameras, 4-channel DVR/NVR, 1TB Seagate surveillance storage, power supply, and professional cabling with mobile app setup.",
+      "features": [
+        "2MP / 4MP Full HD Crystal-Clear Resolution",
+        "ColorVu / Infrared Night Vision (up to 30 meters in dark)",
+        "Mobile App Live View & Playback (Android & iOS)",
+        "Weatherproof IP66 outdoor durability (heat & rain resistant)",
+        "Motion detection alerts sent to your smartphone",
+        "Includes installation, cabling, and router networking"
+      ],
+      "specs": [
+        { "label": "Included Cameras", "value": "4 Full HD Cameras (Dome + Bullet)" },
+        { "label": "Recording Drive", "value": "1TB Surveillance Grade Hard Drive" },
+        { "label": "Brand", "value": "Hikvision / CP Plus Original" },
+        { "label": "Warranty", "value": "2 Years On-Site Brand Warranty" }
+      ],
+      "turnaround": "Installation within 24 Hours",
+      "warranty": "2 Years Brand Warranty",
+      "whatsappMessage": "Hello GS IT Solutions, I am interested in the 4-Camera CCTV Setup (₹12,999). Please arrange a site visit or quotation for my premises."
+    },
+    {
+      "id": "laptop-battery-charger-replacement",
+      "name": "Original Laptop Battery & Adapter Replacement",
+      "category": "Repairs & Upgrades",
+      "price": "₹1,100",
+      "originalPrice": "₹1,600",
+      "priceUnit": "starting",
+      "badge": "Genuine",
+      "image": "/assets/battery-charger.svg",
+      "shortDescription": "Long-lasting original and certified OEM batteries and fast-charging Type-C / barrel adapters with warranty.",
+      "fullDescription": "Restore your laptop's mobility. If your laptop only works when plugged in, shuts down suddenly, or shows 'Service Battery', we provide 100% brand-compatible battery packs and surge-protected original power bricks.",
+      "features": [
+        "Grade-A Li-ion and Li-polymer high density cells",
+        "Over-charge, over-discharge, and short-circuit protection circuits",
+        "65W, 90W, 135W, and 65W/100W USB Type-C PD Fast Chargers",
+        "Compatible with Dell, HP, Lenovo, Acer, ASUS, and Apple MacBook",
+        "Tested backup times of 3 to 6 hours depending on configuration",
+        "Immediate testing and health verification in shop"
+      ],
+      "specs": [
+        { "label": "Compatibility", "value": "All Major Laptop Brands & MacBooks" },
+        { "label": "Safety Standards", "value": "BIS Certified, Surge-Protected" },
+        { "label": "Warranty", "value": "6 to 12 Months Replacement Warranty" },
+        { "label": "Stock", "value": "Readily Available" }
+      ],
+      "turnaround": "Instant Replacement",
+      "warranty": "6-12 Months Warranty",
+      "whatsappMessage": "Hello GS IT Solutions, I need a replacement battery/charger for my laptop. Model: [Enter Model]. Please share availability and price."
+    },
+    {
+      "id": "professional-data-recovery",
+      "name": "Professional Data Recovery (HDD / SSD / USB)",
+      "category": "Repairs & Upgrades",
+      "price": "₹1,800",
+      "originalPrice": "₹2,500",
+      "priceUnit": "starting",
+      "badge": "Confidential",
+      "image": "/assets/data-recovery.svg",
+      "shortDescription": "Safely recover family photos, accounts tally data, work files from dropped, corrupted, or clicking hard disks.",
+      "fullDescription": "Hard drive not detected, clicking sounds, formatted by mistake, or SSD raw partition? Do not panic and avoid running random recovery tools. We recover lost data using cleanroom procedures and hardware imaging with strict 100% data confidentiality.",
+      "features": [
+        "Recovery from Internal & External USB Hard Drives (Seagate, WD, Toshiba)",
+        "SSD controller fault and raw NAND memory recovery",
+        "Accidental format, partition deletion, and ransomware recovery",
+        "Tally data, GST files, PDFs, photos, and video recovery",
+        "Non-destructive sector-by-sector cloning",
+        "Confidentiality guaranteed (We do not view your personal files)"
+      ],
+      "specs": [
+        { "label": "Assessment", "value": "Free Initial Sector Analysis" },
+        { "label": "Supported Media", "value": "HDD, NVMe/SATA SSD, SD Card, Pen Drive" },
+        { "label": "Privacy", "value": "Strict 100% Confidentiality Policy" },
+        { "label": "Success Rate", "value": "Up to 95% on logical & firmware cases" }
+      ],
+      "turnaround": "24 to 72 Hours",
+      "warranty": "Verified Data Guarantee",
+      "whatsappMessage": "Hello GS IT Solutions, I have a storage drive with lost/corrupted data. I need professional data recovery service."
+    },
+    {
+      "id": "it-amc-maintenance-service",
+      "name": "IT Annual Maintenance Contract (AMC) for Offices & Clinics",
+      "category": "Desktop & Custom PC",
+      "price": "₹3,999",
+      "originalPrice": "₹5,000",
+      "priceUnit": "per workstation/yr",
+      "badge": "B2B Solutions",
+      "image": "/assets/amc-service.svg",
+      "shortDescription": "Hassle-free quarterly servicing, antivirus security, network maintenance, and rapid 2-hour on-site breakdown support.",
+      "fullDescription": "Keep your business running without costly downtime. Designed for clinics, chartered accountants, legal firms, schools, and offices in Ahmedabad. Includes regular preventive maintenance, printer/scanner sharing, Wi-Fi optimization, and remote helpdesk.",
+      "features": [
+        "Quarterly scheduled physical cleaning & thermal tuning",
+        "Centralized antivirus & firewall security monitoring",
+        "Local network, Wi-Fi, and printer sharing configuration",
+        "Priority 2-hour on-site visit for critical breakdowns",
+        "Automated daily/weekly local data backup configuration",
+        "Special discounted rates on all hardware replacements"
+      ],
+      "specs": [
+        { "label": "Coverage Area", "value": "Ahmedabad (Sola, SG Highway, Thaltej, etc.)" },
+        { "label": "Response Time", "value": "Remote in 15 mins, On-site under 2 hrs" },
+        { "label": "Contract Term", "value": "Annual (Renewable)" },
+        { "label": "Minimum Units", "value": "3 Systems and above" }
+      ],
+      "turnaround": "Dedicated Account Manager",
+      "warranty": "Year-round Support",
+      "whatsappMessage": "Hello GS IT Solutions, we are looking for an IT AMC contract for our office/clinic with [Number of PCs]. Please share your AMC plans."
+    },
+    {
+      "id": "computer-accessories-networking",
+      "name": "Computer Peripherals, Wi-Fi 6 Routers & Accessories",
+      "category": "Peripherals & Accessories",
+      "price": "₹450",
+      "originalPrice": "₹650",
+      "priceUnit": "starting",
+      "badge": "In Stock",
+      "image": "/assets/peripherals.svg",
+      "shortDescription": "Logitech wireless keyboards, high-DPI mice, TP-Link dual-band routers, HDMI/VGA cables, and laptop backpacks.",
+      "fullDescription": "A complete inventory of essential accessories for work and home setups. High-quality cables, USB hubs, gaming headsets, ergonomic stands, power extensions, and Wi-Fi range extenders from reputable brands.",
+      "features": [
+        "Logitech, HP, and Dell wireless keyboard and mouse combos",
+        "TP-Link, D-Link Gigabit & Wi-Fi 6 high-gain routers",
+        "4K Gold-plated HDMI, DisplayPort, and Type-C multi-port hubs",
+        "Ergonomic aluminum laptop stands for posture health",
+        "Heavy-duty padded laptop backpacks and waterproof sleeves",
+        "Gaming mousepads and USB condenser microphones"
+      ],
+      "specs": [
+        { "label": "Brands", "value": "Logitech, TP-Link, HP, Dell, Zebronics" },
+        { "label": "Warranty", "value": "1 to 3 Years Brand Warranty" },
+        { "label": "Availability", "value": "In-Store Pickup / Local Delivery" }
+      ],
+      "turnaround": "Immediate in Shop",
+      "warranty": "1-3 Years Brand Warranty",
+      "whatsappMessage": "Hello GS IT Solutions, I want to inquire about computer accessories/routers. Please share your available catalog."
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-ssd-clean",
+      "title": "Free Deep Cleaning & Thermal Paste Service",
+      "subtitle": "With Any 512GB or 1TB SSD Upgrade",
+      "description": "Get your laptop running cool and fast. When you upgrade to a high-speed SSD, our technicians will clean out internal exhaust vents, heatsinks, and apply premium Arctic thermal compound worth ₹600 for free.",
+      "couponCode": "SPEEDBOOST2026",
+      "discount": "FREE ₹600 Value",
+      "badge": "Limited Time",
+      "whatsappCta": "Claim Free Thermal Service"
+    },
+    {
+      "id": "offer-student-discount",
+      "title": "Flat ₹1,000 OFF on Certified Laptops",
+      "subtitle": "Special Ahmedabad Student & Educator Benefit",
+      "description": "Show your college or school student ID card and receive an instant flat ₹1,000 cash discount on any certified refurbished Dell, HP, or Lenovo laptop with warranty.",
+      "couponCode": "STUDENT1000",
+      "discount": "FLAT ₹1,000 OFF",
+      "badge": "Student Special",
+      "whatsappCta": "Claim Student Discount"
+    },
+    {
+      "id": "offer-cctv-package",
+      "title": "Complete 4-Camera CCTV Security Deal",
+      "subtitle": "Everything included: 4 Full HD Cameras + DVR + 1TB HDD + Fitting",
+      "description": "Upgrade security for your shop or home on Science City Road. Full setup including 2MP/4MP cameras, 1TB recording drive, mobile app viewing, and cabling at just ₹12,999 (Regular ₹15,500).",
+      "couponCode": "CCTVSECURE",
+      "discount": "SAVE ₹2,500",
+      "badge": "Best Value",
+      "whatsappCta": "Book CCTV Installation"
+    }
+  ],
+  "about": {
+    "title": "Ahmedabad's Reliable IT Hardware & Repair Hub",
+    "subtitle": "Serving Science City Road, Sola, and greater Ahmedabad with transparent pricing and certified technical expertise.",
+    "story": "Founded in 2018 in Sola, Ahmedabad, GS IT SOLUTIONS started with a single promise: providing honest, chip-level computer repairs and verified hardware without hidden charges. Over the past 8 years, we have repaired over 4,500 laptops, assembled hundreds of customized PCs, and secured dozens of local businesses with modern CCTV surveillance systems.",
+    "points": [
+      {
+        "title": "Chip-Level Technicians",
+        "description": "Our in-house engineers repair delicate motherboards down to individual ICs and capacitors, saving you the steep cost of board replacements."
+      },
+      {
+        "title": "No-Fix, No-Fee Guarantee",
+        "description": "We inspect your device and give you an upfront quote. If we cannot fix your issue, you do not pay diagnostic charges."
+      },
+      {
+        "title": "100% Genuine Certified Parts",
+        "description": "We source direct from authorized distributors—genuine screens, brand-tested batteries, original chargers, and Tier-1 SSDs."
+      },
+      {
+        "title": "Direct WhatsApp & Call Support",
+        "description": "No automated ticket queues or robots. Connect directly with our technicians on WhatsApp or call us anytime during shop hours."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "My Dell Inspiron laptop screen broke when my kid dropped it. Visited GS IT Solutions at Sundaram Bunglows, Science City Road and got a new original screen installed in just 45 minutes! Honest pricing and courteous service.",
+      "name": "Hardik Patel",
+      "location": "Science City Road, Ahmedabad",
+      "rating": 5,
+      "service": "Screen Replacement",
+      "date": "2 weeks ago"
+    },
+    {
+      "quote": "Installed a 4-camera Hikvision CCTV system for our dental clinic in Sola. The night vision is crystal clear, and the mobile app setup took just 10 minutes. Highly recommended for commercial security.",
+      "name": "Dr. Nirav Shah",
+      "location": "Sola, Ahmedabad",
+      "rating": 5,
+      "service": "CCTV Surveillance Kit",
+      "date": "1 month ago"
+    },
+    {
+      "quote": "Bought two refurbished Lenovo ThinkPads for our accounting firm. They look and run like brand new laptops, with genuine Windows and great battery life. Saved almost ₹50,000 compared to buying new.",
+      "name": "CA Rajesh Mehta",
+      "location": "Bodakdev, Ahmedabad",
+      "rating": 5,
+      "service": "Refurbished Laptops",
+      "date": "3 weeks ago"
+    },
+    {
+      "quote": "My gaming laptop had a liquid spillage and wouldn't power on. Official service center quoted ₹28,000 for full motherboard replacement. GS IT Solutions fixed it at chip level for just ₹3,200! Genuine life saver.",
+      "name": "Karan Joshi",
+      "location": "Gujarat University Area",
+      "rating": 5,
+      "service": "Motherboard Repair",
+      "date": "2 months ago"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does a typical laptop repair take at your shop?",
+      "a": "Common repairs like screen replacement, battery swapping, and SSD/RAM upgrades are completed same-day within 1 to 2 hours. Complex chip-level motherboard repairs or water damage recovery typically take 24 to 48 hours for proper ultrasonic cleaning and thermal stress testing."
+    },
+    {
+      "q": "Do you provide warranty on repaired laptops and spare parts?",
+      "a": "Yes! All chip-level motherboard repairs come with a 90-day shop service warranty. Replacement parts like screens, batteries, and adapters carry 6 to 12 months replacement warranty, while new SSDs come with 3 to 5 years brand manufacturer warranty."
+    },
+    {
+      "q": "How can I order or inquire through WhatsApp?",
+      "a": "Simply click the 'Order on WhatsApp' button on any product card or the floating WhatsApp button. It opens a chat directly with our shop with the product name and details pre-filled. We reply promptly during shop hours (10:00 AM – 8:00 PM)."
+    },
+    {
+      "q": "What is the condition of your refurbished laptops?",
+      "a": "All our laptops are Grade-A corporate lease returns (Dell Latitude, HP EliteBook, Lenovo ThinkPad). They undergo a 28-point diagnostic test covering screen, battery, thermals, ports, and keyboard. They include original chargers and 3 to 6 months warranty."
+    },
+    {
+      "q": "Can you visit our office or clinic in Ahmedabad for CCTV or computer service?",
+      "a": "Yes. We offer on-site visits for CCTV installations, networking setups, and corporate IT AMC maintenance across Sola, Science City Road, SG Highway, Thaltej, Gota, and surrounding Ahmedabad areas."
+    },
+    {
+      "q": "Where is your physical shop located?",
+      "a": "We are located at FF-5, Block-B, SUNDARAM BUNGLOWS, Science City Rd, opp. ASTMANGAL MAHADEV MANDIR, Sola, Ahmedabad, Gujarat 380060."
+    }
+  ]
+}
