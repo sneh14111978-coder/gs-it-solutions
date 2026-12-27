@@ -16,6 +16,10 @@ import {
   MessageCircle,
   ArrowRight,
   Sparkles,
+  Printer,
+  Video,
+  Fingerprint,
+  Shield,
 } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -26,6 +30,7 @@ interface ServiceItem {
   description: string;
   turnaround: string;
   warranty: string;
+  image?: string;
   icon: React.ReactNode;
   highlights: string[];
   startingPrice: string;
@@ -37,6 +42,7 @@ const verifiedServices: ServiceItem[] = [
     id: "repair",
     title: "Computer & Laptop Repair",
     category: "Chip-Level Diagnostics",
+    image: "/assets/real/zebronics-motherboards.jpg",
     description:
       "Advanced motherboard micro-soldering, liquid spillage corrosion removal, power IC repairs, DC jack replacement, and display line fixes without expensive motherboard replacement.",
     turnaround: "24 – 48 Hours",
@@ -56,6 +62,7 @@ const verifiedServices: ServiceItem[] = [
     id: "upgrades",
     title: "Hardware Upgrades & Replacements",
     category: "Screen, SSD & RAM",
+    image: "/assets/real/ssd-nvme.jpg",
     description:
       "Transform slow PCs into high-speed machines. Genuine NVMe SSD installation, RAM expansion, same-day OEM laptop screen fitting in 30-60 minutes, and original certified batteries.",
     turnaround: "Same-Day (30–90 Mins)",
@@ -75,8 +82,9 @@ const verifiedServices: ServiceItem[] = [
     id: "cctv",
     title: "CCTV Installation & Surveillance",
     category: "Security Systems",
+    image: "/assets/real/cpplus-cctv.jpg",
     description:
-      "End-to-end security surveillance for homes, retail stores, clinics, and offices. 2MP/4MP Full HD Hikvision & CP Plus packages with mobile app remote live streaming and night vision.",
+      "End-to-end security surveillance for homes, retail stores, clinics, and offices. 2MP/4MP Full HD Prama & CP Plus packages with mobile app remote live streaming and night vision.",
     turnaround: "Installation within 24 Hours",
     warranty: "2 Years Brand Warranty",
     icon: <Camera className="h-6 w-6 text-primary" />,
@@ -94,6 +102,7 @@ const verifiedServices: ServiceItem[] = [
     id: "pc-build",
     title: "Custom PC & Gaming Rig Assembly",
     category: "Desktop Workstations",
+    image: "/assets/real/custom-pc-parts.jpg",
     description:
       "Bespoke desktop computer builds engineered for high-FPS gaming, 4K Premiere/DaVinci video rendering, 3D architectural CAD, and corporate accounting workstations.",
     turnaround: "Assembled & Tested in 24–48 Hrs",
@@ -113,6 +122,7 @@ const verifiedServices: ServiceItem[] = [
     id: "data-recovery",
     title: "Professional Data Recovery",
     category: "Storage Restoration",
+    image: "/assets/data-recovery-hdd.jpg",
     description:
       "Safe retrieval of accounting tally data, business GST records, family photos, and documents from formatted, dropped, clicking, or water-damaged internal & external drives.",
     turnaround: "24 – 72 Hours",
@@ -132,6 +142,7 @@ const verifiedServices: ServiceItem[] = [
     id: "amc",
     title: "Corporate IT Support & AMC",
     category: "Annual Maintenance Contracts",
+    image: "/assets/real/tplink-networking.jpg",
     description:
       "Comprehensive annual maintenance for Ahmedabad clinics, schools, CA offices, and commercial enterprises. Regular preventive tuning, antivirus monitoring, and rapid on-site emergency support.",
     turnaround: "2-Hour Priority On-Site Visit",
@@ -146,6 +157,86 @@ const verifiedServices: ServiceItem[] = [
     ],
     whatsappMessage:
       "Hello GS IT Solutions, our office is looking for an IT AMC contract for our systems in Ahmedabad.",
+  },
+  {
+    id: "printer-solutions",
+    title: "Printer Sales, Setup & Repair",
+    category: "Office & Home Printing",
+    image: "/assets/real/hp-printer.jpg",
+    description:
+      "Complete sales, installation, and servicing for HP Smart Tank, Canon, Epson, and LaserJet printers. Includes Wi-Fi network sharing, printhead cleaning, roller replacement, and genuine ink/toner supply.",
+    turnaround: "Same-Day Servicing",
+    warranty: "Brand & Service Warranty",
+    icon: <Printer className="h-6 w-6 text-primary" />,
+    startingPrice: "",
+    highlights: [
+      "HP Smart Tank, InkTank & LaserJet models",
+      "Wireless & multi-PC office printer sharing",
+      "Printhead cleaning, paper jam & fuser repair",
+      "Genuine ink bottles & toner cartridges",
+    ],
+    whatsappMessage:
+      "Hello GS IT Solutions, I want details for Printer sales/repair service.",
+  },
+  {
+    id: "vdp-systems",
+    title: "Video Door Phone (VDP) Systems",
+    category: "Smart Entry & Intercom",
+    image: "/assets/real/vdp-system.jpg",
+    description:
+      "HD touchscreen indoor monitors with weatherproof night-vision outdoor camera doorbells and RFID unlock support. Ideal for bungalows, apartments, clinics, and secure office entrances.",
+    turnaround: "Same-Day Installation",
+    warranty: "1–2 Year Product Warranty",
+    icon: <Video className="h-6 w-6 text-primary" />,
+    startingPrice: "",
+    highlights: [
+      "7-inch HD touchscreen indoor monitor",
+      "Two-way audio & clear night-vision camera",
+      "Electric door lock & RFID keycard integration",
+      "Multi-apartment & villa intercom wiring",
+    ],
+    whatsappMessage:
+      "Hello GS IT Solutions, I am interested in Video Door Phone (VDP) installation.",
+  },
+  {
+    id: "attendance-machine",
+    title: "Biometric Attendance Machines",
+    category: "Access & Time Tracking",
+    image: "/assets/real/attendance-machine.jpg",
+    description:
+      "Accurate fingerprint, RFID card, and face-recognition attendance terminals (ZKTeco, eSSL) with complete software installation, shift management, and Excel/payroll report export.",
+    turnaround: "Same-Day Setup & Training",
+    warranty: "1-Year Manufacturer Warranty",
+    icon: <Fingerprint className="h-6 w-6 text-primary" />,
+    startingPrice: "",
+    highlights: [
+      "High-speed optical fingerprint & RFID reader",
+      "LAN, Wi-Fi & USB attendance log sync",
+      "Automated shift, overtime & payroll reports",
+      "Door access control lock integration",
+    ],
+    whatsappMessage:
+      "Hello GS IT Solutions, I need a Biometric Attendance Machine for our office.",
+  },
+  {
+    id: "boom-barrier",
+    title: "Automated Boom Barrier Systems",
+    category: "Perimeter Gate Automation",
+    image: "/assets/real/boom-barrier.jpg",
+    description:
+      "Heavy-duty automatic vehicle boom barriers for residential societies, commercial complexes, factories, and parking lots—supporting remote control, RFID/FASTag readers, and loop safety sensors.",
+    turnaround: "Site Survey & Installation",
+    warranty: "On-Site Service & Warranty",
+    icon: <Shield className="h-6 w-6 text-primary" />,
+    startingPrice: "",
+    highlights: [
+      "3m to 6m heavy-duty reflective boom arm",
+      "Remote, push-button & RFID/FASTag access",
+      "Anti-crush safety sensor & manual release",
+      "Weatherproof motor for 24/7 continuous duty",
+    ],
+    whatsappMessage:
+      "Hello GS IT Solutions, I want a quote for an Automated Boom Barrier installation.",
   },
 ];
 
@@ -181,7 +272,17 @@ export function ServicesSection() {
               className="group flex flex-col justify-between rounded-3xl border border-border bg-paper p-6 sm:p-7 shadow-soft transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/50 hover:shadow-lift"
             >
               <div>
-                {/* Card Header with Icon & Pricing */}
+                {service.image && (
+                  <div className="mb-4 aspect-[16/10] w-full overflow-hidden rounded-2xl border border-border bg-surface">
+                    <img
+                      src={service.image}
+                      alt={service.title}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                )}
+                {/* Card Header with Icon & Category */}
                 <div className="flex items-start justify-between gap-3">
                   <div className="grid h-12 w-12 place-items-center rounded-2xl bg-primary/10 border border-primary/20 group-hover:bg-primary/20 transition-colors">
                     {service.icon}
@@ -189,9 +290,6 @@ export function ServicesSection() {
                   <div className="text-right">
                     <span className="text-[0.7rem] uppercase font-bold text-muted block">
                       {service.category}
-                    </span>
-                    <span className="text-xs font-black text-primary">
-                      {service.startingPrice}
                     </span>
                   </div>
                 </div>

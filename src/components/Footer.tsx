@@ -16,7 +16,7 @@ export function Footer() {
     { label: "Home", href: "#hero" },
     { label: "Hardware Showcase", href: "#showcase" },
     { label: "Products Catalog", href: "#products" },
-    { label: "Technical Services", href: "#services" },
+    { label: "Technical Services", href: "#products" },
     { label: "About GS IT", href: "#about" },
     { label: "FAQ", href: "#faq" },
     { label: "Contact Us", href: "#contact" },
@@ -27,7 +27,7 @@ export function Footer() {
     "Motherboard Chip-Level Repair",
     "Screen & Display Replacement",
     "SSD & RAM Performance Upgrades",
-    "Hikvision & CP Plus CCTV Surveillance",
+    "Prama & CP Plus CCTV Surveillance",
     "Custom Gaming & Workstation Assembly",
     "Professional Cleanroom Data Recovery",
     "Corporate IT AMC Maintenance",
@@ -41,9 +41,24 @@ export function Footer() {
           <div className="lg:col-span-4">
             <Logo className="text-inverse-foreground" large />
             <p className="mt-4 max-w-sm text-sm text-inverse-foreground/75 leading-relaxed">
-              Ahmedabad&apos;s trusted center for high-performance certified laptops, chip-level motherboard restoration, custom PC assembly, CCTV surveillance systems, and genuine IT hardware. Serving Sola & Science City Road since {shop.yearEstablished}.
+              Ahmedabad&apos;s trusted center for high-performance certified laptops, chip-level motherboard restoration, custom PC assembly, CCTV surveillance systems, and genuine IT hardware. Serving Science City, Ahmedabad since {shop.yearEstablished}.
             </p>
 
+            {/* Rating pill */}
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/15 border border-amber-400/30 px-3 py-1 text-xs font-black text-amber-300">
+                <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                {shop.rating} / 5.0 Google Rating
+              </span>
+              <a
+                href={shop.social.googleMaps}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs text-inverse-foreground/60 hover:text-primary transition"
+              >
+                Verified Google Reviews
+              </a>
+            </div>
 
             {/* Social Links */}
             <div className="mt-6 flex items-center gap-3">
@@ -110,7 +125,7 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5 text-xs sm:text-sm text-inverse-foreground/75">
               {serviceLinks.map((s) => (
                 <li key={s}>
-                  <a href="#services" className={linkClass}>
+                  <a href="#products" className={linkClass}>
                     {s}
                   </a>
                 </li>
@@ -182,7 +197,7 @@ export function Footer() {
         {/* Bottom Strip */}
         <div className="mt-12 flex flex-col gap-3 border-t border-inverse-foreground/15 pt-6 text-xs text-inverse-foreground/60 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {shop.name} ({shop.legalName}). All rights reserved. Sola, Ahmedabad, Gujarat.
+            © {new Date().getFullYear()} {shop.name} ({shop.legalName}). All rights reserved. Science City, Ahmedabad.
           </p>
           <div className="flex items-center gap-4">
             <a href="/privacy" className="hover:text-primary transition">

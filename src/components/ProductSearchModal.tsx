@@ -147,12 +147,6 @@ export function ProductSearchModal({ open, onOpenChange }: ProductSearchModalPro
                     </div>
 
                     <div className="flex items-center justify-between sm:justify-end gap-2.5 shrink-0 pl-16 sm:pl-0">
-                      <div className="text-right">
-                        <span className="font-display text-sm font-bold text-primary">{p.price}</span>
-                        {p.originalPrice && (
-                          <span className="ml-1 text-xs text-muted line-through">{p.originalPrice}</span>
-                        )}
-                      </div>
                       <a
                         href={getProductWhatsAppUrl(p)}
                         target="_blank"

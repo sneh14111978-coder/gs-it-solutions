@@ -254,29 +254,6 @@ export function InteractiveShowcase() {
                     {currentItem.name}
                   </h3>
 
-                  {/* Pricing Box */}
-                  <div className="mt-4 flex items-baseline gap-3 rounded-2xl border border-border bg-surface p-4">
-                    <div>
-                      <span className="text-xs uppercase tracking-wider text-muted font-semibold block">
-                        Direct Shop Price
-                      </span>
-                      <span className="font-display text-3xl font-black text-primary">
-                        {currentItem.price}
-                      </span>
-                      {currentItem.priceUnit && (
-                        <span className="ml-1.5 text-xs text-muted font-medium">({currentItem.priceUnit})</span>
-                      )}
-                    </div>
-                    {currentItem.originalPrice && (
-                      <div className="ml-auto text-right">
-                        <span className="text-xs text-muted block">Regular Price</span>
-                        <span className="text-sm font-semibold text-muted line-through">
-                          {currentItem.originalPrice}
-                        </span>
-                      </div>
-                    )}
-                  </div>
-
                   <p className="mt-4 text-sm sm:text-base text-muted leading-relaxed">
                     {currentItem.shortDescription}
                   </p>

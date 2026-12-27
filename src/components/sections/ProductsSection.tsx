@@ -91,18 +91,6 @@ function ProductModal({ product, onClose }: { product: Product; onClose: () => v
                 {product.name}
               </h2>
             </div>
-            <div className="sm:text-right shrink-0">
-              <span className="text-xs text-muted block uppercase font-semibold">Price</span>
-              <div className="flex items-baseline gap-2 sm:justify-end">
-                <span className="text-3xl font-black text-primary font-display">{product.price}</span>
-                {product.originalPrice && (
-                  <span className="text-sm text-muted line-through">{product.originalPrice}</span>
-                )}
-              </div>
-              {product.priceUnit && (
-                <p className="text-xs text-muted font-medium">{product.priceUnit}</p>
-              )}
-            </div>
           </div>
 
           <p className="mt-4 text-base text-muted leading-relaxed">{product.fullDescription}</p>
@@ -156,7 +144,7 @@ function ProductModal({ product, onClose }: { product: Product; onClose: () => v
               className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#25D366] py-3.5 text-base font-bold text-white shadow-lg shadow-emerald-500/20 transition hover:bg-[#22c55e]"
             >
               <MessageCircle className="h-5 w-5" />
-              <span>Inquire / Order on WhatsApp · {product.price}</span>
+              <span>Inquire / Order on WhatsApp</span>
             </a>
             <a
               href={`tel:${shopData.shop.phoneRaw}`}
@@ -246,24 +234,8 @@ function ProductCard({ product }: { product: Product }) {
             ))}
           </div>
 
-          {/* Pricing & Actions */}
-          <div className="mt-auto pt-4 border-t border-border flex items-end justify-between gap-3">
-            <div>
-              <div className="flex items-baseline gap-1.5">
-                <span className="font-display text-xl font-extrabold text-primary">
-                  {product.price}
-                </span>
-                {product.originalPrice && (
-                  <span className="text-xs text-muted line-through font-medium">
-                    {product.originalPrice}
-                  </span>
-                )}
-              </div>
-              {product.priceUnit && (
-                <span className="text-[0.7rem] text-muted block">{product.priceUnit}</span>
-              )}
-            </div>
-
+          {/* Actions */}
+          <div className="mt-auto pt-4 border-t border-border flex items-center justify-end gap-2">
             <div className="flex items-center gap-1.5">
               <button
                 type="button"

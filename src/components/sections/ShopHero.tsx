@@ -27,7 +27,7 @@ const heroShowcases = [
     title: "Custom High-FPS Gaming & Workstations",
     tagline: "Intel 14th Gen / AMD Ryzen · RTX 40-Series · Liquid Cooling",
     price: "From ₹42,000",
-    image: "/assets/custom-pc.svg",
+    image: "/assets/real/custom-pc-parts.jpg",
     specs: ["Stress-Tested with 3DMark", "3-Year Brand Component Warranty", "ARGB Tempered Glass"],
     targetHref: "#products",
   },
@@ -37,7 +37,7 @@ const heroShowcases = [
     title: "Certified Grade-A Refurbished Laptops",
     tagline: "Dell Latitude · Lenovo ThinkPad · HP EliteBook · Win 11 Pro",
     price: "From ₹19,500",
-    image: "/assets/laptop-business.svg",
+    image: "/assets/real/hp-laptops.jpg",
     specs: ["28-Point Hardware Audit", "Up to 6 Months Warranty", "Core i5/i7 + NVMe SSD"],
     targetHref: "#products",
   },
@@ -47,17 +47,17 @@ const heroShowcases = [
     title: "Advanced IC & Motherboard Rework",
     tagline: "Infrared BGA Stations · No-Fix No-Fee · Save ₹15,000+",
     price: "From ₹1,200",
-    image: "/assets/motherboard-repair.svg",
+    image: "/assets/real/pc-repair-internal.jpg",
     specs: ["Free Diagnostic", "Liquid Spillage Recovery", "90-Day Service Warranty"],
     targetHref: "#services",
   },
   {
     id: "cctv",
     tabLabel: "CCTV Security",
-    title: "4-Camera Hikvision & CP Plus Setup",
+    title: "4-Camera Prama & CP Plus Setup",
     tagline: "Full HD ColorVu Night Vision · 1TB Drive · Mobile App",
     price: "From ₹12,999",
-    image: "/assets/cctv-system.svg",
+    image: "/assets/real/cpplus-cctv.jpg",
     specs: ["Complete Fitting Included", "2-Year On-Site Brand Warranty", "Remote Phone Live-View"],
     targetHref: "#products",
   },
@@ -103,6 +103,7 @@ export function ShopHero() {
   return (
     <section
       id="hero"
+      data-theme="dark"
       className="relative min-h-[92vh] overflow-hidden bg-slate-950 pt-[calc(var(--header-h)+20px)] pb-14 text-white"
     >
       <AmbientGlow />
@@ -116,10 +117,10 @@ export function ShopHero() {
             transition={{ duration: 0.5 }}
             className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-500/10 px-4 py-1.5 text-xs sm:text-sm font-medium text-sky-300 backdrop-blur-md shadow-sm"
           >
-            <MapPin className="h-3.5 w-3.5 text-sky-400 shrink-0" />
-            <span>Sundaram Bunglows, Science City Rd · Sola, Ahmedabad</span>
+            <Sparkles className="h-3.5 w-3.5 text-sky-400 shrink-0" />
+            <span className="font-bold tracking-wide text-white">{shop.name}</span>
             <span className="hidden xs:inline text-sky-400/50">•</span>
-            <span className="hidden xs:inline font-bold text-sky-200">Same-Day Service</span>
+            <span className="hidden xs:inline font-semibold text-sky-200">Science City, Ahmedabad</span>
           </motion.div>
         </div>
 
@@ -133,7 +134,7 @@ export function ShopHero() {
           >
             Premium Hardware.{" "}
             <br className="hidden sm:inline" />
-            <span className="bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-300 bg-clip-text text-transparent">
+            <span id="hero-headline-highlight" className="bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-300 bg-clip-text text-transparent">
               Precision IT Repairs.
             </span>
           </motion.h1>
@@ -146,6 +147,29 @@ export function ShopHero() {
           >
             Welcome to <strong className="text-white font-semibold">{shop.name}</strong>. Ahmedabad&apos;s trusted center for certified refurbished business laptops, custom-assembled gaming rigs, chip-level motherboard restoration, and enterprise CCTV surveillance.
           </motion.p>
+
+          {/* Social Proof Star Rating */}
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.3 }}
+            className="mt-4 flex items-center justify-center gap-2.5 text-sm"
+          >
+            <div className="flex text-amber-400" aria-label={`Rated ${shop.rating} out of 5 stars`}>
+              {[1, 2, 3, 4, 5].map((star) => (
+                <Star key={star} className="h-4 w-4 fill-amber-400" />
+              ))}
+            </div>
+            <span className="font-bold text-white">{shop.rating} / 5.0</span>
+            <a
+              href={shop.social.googleMaps}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-slate-400 hover:text-sky-300 transition text-xs sm:text-sm underline-offset-4 hover:underline"
+            >
+              (Verified Google Reviews)
+            </a>
+          </motion.div>
 
           {/* Call to Actions */}
           <motion.div
@@ -160,7 +184,7 @@ export function ShopHero() {
               whileTap={{ scale: 0.98 }}
               className="group flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-base font-bold text-primary-foreground shadow-lg shadow-sky-500/25 transition-all hover:bg-sky-500 hover:shadow-sky-500/40"
             >
-              <span>Explore Products & Upgrades</span>
+              <span>Explore Products &amp; Upgrades</span>
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </motion.a>
 
@@ -200,6 +224,7 @@ export function ShopHero() {
             {heroShowcases.map((showcase, idx) => (
               <button
                 key={showcase.id}
+                id={`hero-tab-${idx}`}
                 role="tab"
                 type="button"
                 aria-selected={activeTab === idx}
@@ -238,9 +263,6 @@ export function ShopHero() {
                   <div className="absolute bottom-3.5 left-4 right-4 flex items-center justify-between">
                     <span className="rounded-full bg-slate-950/80 px-3 py-1 text-xs font-bold text-sky-300 backdrop-blur-md border border-sky-400/30">
                       GS IT Authenticated
-                    </span>
-                    <span className="rounded-full bg-sky-500 px-3 py-1 text-xs font-black text-white shadow-md">
-                      {currentHero.price}
                     </span>
                   </div>
                 </div>
@@ -297,11 +319,11 @@ export function ShopHero() {
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6 }}
-          className="mx-auto mt-12 grid max-w-4xl grid-cols-3 gap-4 border-t border-white/10 pt-8"
+          className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-4 border-t border-white/10 pt-8 sm:grid-cols-3"
         >
           {[
-            { value: shop.yearsInService, label: "Years Serving Sola" },
-            { value: shop.repairsCompleted, label: "Repairs Completed" },
+            { value: shop.yearsInService, label: "Years Serving Ahmedabad" },
+            { value: `${shop.rating} ★`, label: "Customer Satisfaction" },
             { value: "90 Days", label: "Repair Warranty" },
           ].map(({ value, label }) => (
             <div key={label} className="text-center">

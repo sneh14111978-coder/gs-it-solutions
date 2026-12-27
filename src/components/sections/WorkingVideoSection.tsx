@@ -15,6 +15,11 @@ const workingVideos = [
     title: "GS IT Solutions Workshop in Action",
     description: "Precision component servicing, upgrades, and quality checks before delivery.",
   },
+  {
+    src: "/media/working-video-3.mp4",
+    title: "Custom PC & Hardware Assembly",
+    description: "Live hardware assembly, diagnostics, and workstation setup at our Science City lab.",
+  },
 ];
 
 export function WorkingVideoSection() {
@@ -41,7 +46,7 @@ export function WorkingVideoSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-8 md:grid-cols-2">
+        <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {workingVideos.map((item) => (
             <div
               key={item.src}

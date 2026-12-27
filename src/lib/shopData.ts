@@ -119,7 +119,7 @@ export function buildWhatsAppUrl(phoneOrNumber: string, message: string): string
  * Creates an inquiry link for a specific product
  */
 export function getProductWhatsAppUrl(product: Product): string {
-  const defaultMsg = `Hello ${shopData.shop.name}, I am interested in: ${product.name} (${product.price}). Please share more details and availability.`;
+  const defaultMsg = `Hello ${shopData.shop.name}, I am interested in: ${product.name}. Please share more details and availability.`;
   return buildWhatsAppUrl(shopData.shop.whatsappNumber, product.whatsappMessage || defaultMsg);
 }
 

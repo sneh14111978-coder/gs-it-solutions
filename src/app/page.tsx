@@ -1,12 +1,13 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { LogoIntroSection } from "@/components/sections/LogoIntroSection";
 import { ShopHero } from "@/components/sections/ShopHero";
 import { ProductsSection } from "@/components/sections/ProductsSection";
 import { ProductShowcase } from "@/components/sections/ProductShowcase";
 import { InteractiveShowcase } from "@/components/sections/InteractiveShowcase";
-import { ServicesSection } from "@/components/sections/ServicesSection";
 import { WorkingVideoSection } from "@/components/sections/WorkingVideoSection";
 import { AboutSection } from "@/components/sections/AboutSection";
+import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
   keywords: [
     "laptop repair Ahmedabad",
     "refurbished laptop Ahmedabad",
-    "GS IT Solutions Sola",
+    "GS IT Solutions Science City Ahmedabad",
     "computer repair Science City Road",
     "CCTV installation Ahmedabad",
     "motherboard chip level repair",
@@ -41,15 +42,18 @@ export default function HomePage() {
     <>
       <Header />
       <main id="main">
+        <LogoIntroSection />
         <ShopHero />
-        <ProductShowcase />
-        <ProductsSection />
-        <InteractiveShowcase />
-        <ServicesSection />
-        <WorkingVideoSection />
-        <AboutSection />
-        <FaqSection />
-        <ContactSection />
+        <div className="dark bg-[#0e0e0e] text-[#f5f1ea]">
+          <ProductShowcase />
+          <ProductsSection />
+          <InteractiveShowcase />
+          <WorkingVideoSection />
+          <AboutSection />
+          <TestimonialsSection />
+          <FaqSection />
+          <ContactSection />
+        </div>
       </main>
       <Footer />
       <WhatsAppFloat />

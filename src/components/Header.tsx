@@ -10,10 +10,9 @@ import { ThemeToggle } from "./ThemeToggle";
 import { ProductSearchModal } from "./ProductSearchModal";
 
 const navItems = [
-  { label: "Home", href: "#hero" },
+  { label: "Home", href: "#intro" },
   { label: "Showcase", href: "#showcase" },
-  { label: "Products", href: "#products" },
-  { label: "Services", href: "#services" },
+  { label: "Products & Services", href: "#products" },
   { label: "Videos", href: "#working-video" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
@@ -50,7 +49,7 @@ export function Header() {
               Open Mon-Sat: 10:00 AM – 8:00 PM
             </span>
             <span className="text-white/40">|</span>
-            <span className="text-slate-300">Science City Road, Sola, Ahmedabad</span>
+            <span className="text-slate-300">Science City, Ahmedabad</span>
           </div>
           <div className="flex items-center gap-3">
             <span className="flex items-center gap-1 text-slate-300">
@@ -73,7 +72,7 @@ export function Header() {
         >
           {/* Logo */}
           <a
-            href="#hero"
+            href="#intro"
             aria-label="GS IT SOLUTIONS home"
             className="rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
           >
@@ -86,7 +85,10 @@ export function Header() {
               <li key={item.href}>
                 <a
                   href={item.href}
-                  className="rounded-full px-3.5 py-1.5 text-[0.875rem] font-medium text-ink transition-colors hover:bg-primary/10 hover:text-primary"
+                  className={cn(
+                    "rounded-full px-3.5 py-1.5 text-[0.875rem] font-medium transition-colors hover:bg-primary/15 hover:text-primary",
+                    scrolled ? "text-ink" : "text-white",
+                  )}
                 >
                   {item.label}
                 </a>

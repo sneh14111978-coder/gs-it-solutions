@@ -42,7 +42,7 @@ export function ProductShowcase() {
   const orderUrl = React.useMemo(() => {
     const base =
       product.whatsappMessage ||
-      `Hello ${shopData.shop.name}, I am interested in: ${product.name} (${product.price}). Please share more details and availability.`;
+      `Hello ${shopData.shop.name}, I am interested in: ${product.name}. Please share more details and availability.`;
     const msg = colors?.length ? `${base} Preferred colour: ${color.label}.` : base;
     return buildWhatsAppUrl(shopData.shop.whatsappNumber, msg);
   }, [product, colors, color.label]);
@@ -56,10 +56,13 @@ export function ProductShowcase() {
     [],
   );
 
-  // Keep the active thumbnail visible in the rail without moving the page.
+  // Keep the active thumbnail visible in the horizontal rail without ever scrolling the page.
   React.useEffect(() => {
-    const el = railRef.current?.querySelector<HTMLElement>('[aria-current="true"]');
-    el?.scrollIntoView({ inline: "center", block: "nearest", behavior: reduce ? "auto" : "smooth" });
+    const rail = railRef.current;
+    const el = rail?.querySelector<HTMLElement>('[aria-current="true"]');
+    if (!rail || !el) return;
+    const targetLeft = el.offsetLeft - rail.clientWidth / 2 + el.clientWidth / 2;
+    rail.scrollTo({ left: Math.max(0, targetLeft), behavior: reduce ? "auto" : "smooth" });
   }, [index, reduce]);
 
   const onKeyDown = (e: React.KeyboardEvent) => {
@@ -246,13 +249,6 @@ export function ProductShowcase() {
                 <h3 className="mt-2 font-display text-3xl font-black leading-tight tracking-tight sm:text-4xl">
                   {product.name}
                 </h3>
-                <div className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <span className="text-3xl font-black text-sky-300">{product.price}</span>
-                  {product.originalPrice && (
-                    <span className="text-white/50 line-through">{product.originalPrice}</span>
-                  )}
-                  {product.priceUnit && <span className="text-sm text-white/60">{product.priceUnit}</span>}
-                </div>
                 <p className="mt-4 max-w-xl leading-relaxed text-white/70">{product.fullDescription}</p>
               </motion.div>
             </AnimatePresence>
@@ -322,7 +318,7 @@ export function ProductShowcase() {
                 className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-7 py-4 text-base font-bold text-white shadow-lg shadow-green-500/20 transition hover:bg-[#22c55e] focus-visible:outline-white"
               >
                 <MessageCircle className="h-5 w-5" aria-hidden="true" />
-                Order on WhatsApp · {product.price}
+                Order on WhatsApp
               </a>
               <a
                 href="#products"

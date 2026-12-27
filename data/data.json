@@ -3,54 +3,88 @@
     "name": "GS IT SOLUTIONS",
     "legalName": "G S IT Solution",
     "tagline": "Complete Laptop, Desktop, IT Hardware & CCTV Security Solutions",
-    "subTagline": "Sales · Chip-Level Repair · Custom PC Assembly · CCTV Installation in Sola, Ahmedabad",
-    "description": "Your trusted IT hardware service center in Ahmedabad. Specializing in high-performance refurbished laptops, chip-level motherboard repairs, same-day screen & battery replacement, custom gaming rigs, and enterprise CCTV surveillance.",
-    "phone": "+91 83200 99540",
-    "phoneDisplay": "+91 83200 99540",
-    "phoneRaw": "+918320099540",
-    "whatsappNumber": "918320099540",
-    "whatsappDisplay": "+91 83200 99540",
-    "email": "info@gsitsolutions.in",
+    "subTagline": "Sales · Chip-Level Repair · Custom PC Assembly · CCTV Installation in Science City, Ahmedabad",
+    "description": "Your trusted IT hardware service center in Science City, Ahmedabad. Specializing in high-performance refurbished laptops, chip-level motherboard repairs, same-day screen & battery replacement, custom gaming rigs, and enterprise CCTV surveillance.",
+    "phone": "+91 99986 20730",
+    "phoneDisplay": "+91 99986 20730",
+    "phoneRaw": "+919998620730",
+    "whatsappNumber": "919998620730",
+    "whatsappDisplay": "+91 99986 20730",
+    "email": "gsitsolutions99@gmail.com",
     "emailNote": "TODO: Replace with shop official email",
-    "address": "FF-5, Block-B, SUNDARAM BUNGLOWS, Science City Rd, opp. ASTMANGAL MAHADEV MANDIR, Sola",
-    "fullAddress": "FF-5, Block-B, SUNDARAM BUNGLOWS, Science City Rd, opp. ASTMANGAL MAHADEV MANDIR, Sola, Ahmedabad, Gujarat 380060",
+    "address": "Science City, Ahmedabad",
+    "fullAddress": "Science City, Ahmedabad",
     "city": "Ahmedabad",
     "state": "Gujarat",
-    "pincode": "380060",
+    "pincode": "",
     "country": "India",
-    "landmark": "opp. ASTMANGAL MAHADEV MANDIR, Sola",
-    "mapUrl": "https://maps.google.com/?q=FF-5+Block-B+Sundaram+Bunglows+Science+City+Road+opp+Astmangal+Mahadev+Mandir+Sola+Ahmedabad+380060",
-    "mapEmbedQuery": "FF-5, Block-B, SUNDARAM BUNGLOWS, Science City Rd, opp. ASTMANGAL MAHADEV MANDIR, Sola, Ahmedabad, Gujarat 380060",
+    "landmark": "Science City, Ahmedabad",
+    "mapUrl": "https://share.google/lVm6X88cPMNNHJGeW",
+    "mapEmbedQuery": "Science City, Ahmedabad",
     "hours": {
       "weekdays": "Monday – Saturday: 10:00 AM – 8:00 PM",
       "sunday": "Sunday: Closed (Emergency on-call available)",
       "lunchBreak": "Open continuously"
     },
-    "rating": 4.8,
-    "reviewCount": 184,
+    "rating": 5.0,
+    "reviewCount": 5,
     "yearEstablished": "2018",
     "yearsInService": "8+",
     "repairsCompleted": "4,500+",
     "social": {
-      "whatsapp": "https://wa.me/918320099540",
-      "googleMaps": "https://maps.google.com/?q=FF-5+Block-B+Sundaram+Bunglows+Science+City+Road+opp+Astmangal+Mahadev+Mandir+Sola+Ahmedabad+380060",
+      "whatsapp": "https://wa.me/919998620730",
+      "googleMaps": "https://share.google/lVm6X88cPMNNHJGeW",
       "facebook": "https://facebook.com/gsitsolutions.ahmedabad",
       "instagram": "https://instagram.com/gsitsolutions.ahm"
     }
   },
   "nav": [
-    { "label": "Home", "href": "#hero" },
-    { "label": "Products & Services", "href": "#products" },
-    { "label": "Offers", "href": "#offers" },
-    { "label": "About", "href": "#about" },
-    { "label": "Reviews", "href": "#testimonials" },
-    { "label": "Contact", "href": "#contact" }
+    {
+      "label": "Home",
+      "href": "#hero"
+    },
+    {
+      "label": "Products & Services",
+      "href": "#products"
+    },
+    {
+      "label": "Offers",
+      "href": "#offers"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Reviews",
+      "href": "#testimonials"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
   ],
   "trustHighlights": [
-    { "icon": "Clock", "title": "Same-Day Service", "desc": "Screen, battery, and SSD upgrades fitted in under 2 hours" },
-    { "icon": "ShieldCheck", "title": "90-Day Warranty", "desc": "Peace of mind with warranty on all chip-level repairs & parts" },
-    { "icon": "Cpu", "title": "100% Genuine Parts", "desc": "OEM certified displays, batteries, adaptors and NVMe SSDs" },
-    { "icon": "Wrench", "title": "Free Diagnostic", "desc": "No-fix-no-fee policy with honest upfront pricing estimate" }
+    {
+      "icon": "Clock",
+      "title": "Same-Day Service",
+      "desc": "Screen, battery, and SSD upgrades fitted in under 2 hours"
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "90-Day Warranty",
+      "desc": "Peace of mind with warranty on all chip-level repairs & parts"
+    },
+    {
+      "icon": "Cpu",
+      "title": "100% Genuine Parts",
+      "desc": "OEM certified displays, batteries, adaptors and NVMe SSDs"
+    },
+    {
+      "icon": "Wrench",
+      "title": "Free Diagnostic",
+      "desc": "No-fix-no-fee policy with honest upfront pricing estimate"
+    }
   ],
   "categories": [
     "All",
@@ -69,7 +103,7 @@
       "originalPrice": "₹55,000",
       "priceUnit": "starting",
       "badge": "Best Seller",
-      "image": "/assets/laptop-business.svg",
+      "image": "/assets/real/hp-laptops.jpg",
       "shortDescription": "Grade-A tested corporate business laptops with Core i5/i7, high-speed SSD, and fresh Windows 11 Pro.",
       "fullDescription": "Perfect for students, chartered accountants, offices, and developers. Every laptop passes a rigorous 28-point hardware test including battery health, motherboard thermals, display quality, and keyboard response. Includes original power adapter and warranty.",
       "features": [
@@ -81,10 +115,22 @@
         "Fresh Genuine Windows 11 + MS Office Pre-installed"
       ],
       "specs": [
-        { "label": "Condition", "value": "Grade-A Certified Refurbished" },
-        { "label": "Brands", "value": "Dell Latitude, Lenovo ThinkPad, HP EliteBook" },
-        { "label": "Warranty", "value": "3 to 6 Months Shop Warranty" },
-        { "label": "Accessories", "value": "Original Charger + Free Laptop Bag" }
+        {
+          "label": "Condition",
+          "value": "Grade-A Certified Refurbished"
+        },
+        {
+          "label": "Brands",
+          "value": "Dell Latitude, Lenovo ThinkPad, HP EliteBook"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 to 6 Months Shop Warranty"
+        },
+        {
+          "label": "Accessories",
+          "value": "Original Charger + Free Laptop Bag"
+        }
       ],
       "turnaround": "Ready in Stock (Visit Shop / Same-Day Delivery in Ahmedabad)",
       "warranty": "Up to 6 Months Warranty",
@@ -98,7 +144,7 @@
       "originalPrice": "₹48,000",
       "priceUnit": "starting build",
       "badge": "Custom Built",
-      "image": "/assets/custom-pc.svg",
+      "image": "/assets/real/custom-pc-parts.jpg",
       "shortDescription": "Tailored desktop assemblies for 4K video editing, 3D architecture rendering, and high-FPS 1080p/1440p gaming.",
       "fullDescription": "Built to your exact budget and workload requirements. We configure Intel 12th/13th/14th Gen or AMD Ryzen 5/7/9 processors with NVIDIA RTX 3060/4060 graphics cards, optimal airflow cabinets, gold-rated PSUs, and neat cable management.",
       "features": [
@@ -110,10 +156,22 @@
         "Stress-tested with 3DMark and Cinebench prior to delivery"
       ],
       "specs": [
-        { "label": "Assembly Time", "value": "24 to 48 Hours" },
-        { "label": "Warranty", "value": "3 Years Brand Warranty on Components" },
-        { "label": "Cooling", "value": "High-efficiency Air or Liquid AIO" },
-        { "label": "Cable Management", "value": "Professional Clean Routing" }
+        {
+          "label": "Assembly Time",
+          "value": "24 to 48 Hours"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 Years Brand Warranty on Components"
+        },
+        {
+          "label": "Cooling",
+          "value": "High-efficiency Air or Liquid AIO"
+        },
+        {
+          "label": "Cable Management",
+          "value": "Professional Clean Routing"
+        }
       ],
       "turnaround": "Built & tested in 24-48 Hours",
       "warranty": "3 Years Component Warranty",
@@ -127,7 +185,7 @@
       "originalPrice": "₹1,800",
       "priceUnit": "starting",
       "badge": "Expert Service",
-      "image": "/assets/motherboard-repair.svg",
+      "image": "/assets/real/pc-repair-internal.jpg",
       "shortDescription": "Advanced BGA rework, short-circuit diagnostics, water damage recovery, and display IC repair without costly board replacement.",
       "fullDescription": "Don't spend ₹15,000+ replacing your entire motherboard. Our skilled technicians in Sola diagnose power IC faults, charging issues, BIOS corruption, dead laptops, and capacitor shorts using specialized oscilloscopes and micro-soldering stations.",
       "features": [
@@ -139,10 +197,22 @@
         "No-Fix No-Fee policy (Free diagnosis)"
       ],
       "specs": [
-        { "label": "Diagnostic Cost", "value": "100% Free if repaired" },
-        { "label": "Success Rate", "value": "Over 92% recovery rate" },
-        { "label": "Equipment", "value": "Infrared BGA Rework Station & Thermal Cam" },
-        { "label": "Testing", "value": "Full 4-hour burn-in stress test" }
+        {
+          "label": "Diagnostic Cost",
+          "value": "100% Free if repaired"
+        },
+        {
+          "label": "Success Rate",
+          "value": "Over 92% recovery rate"
+        },
+        {
+          "label": "Equipment",
+          "value": "Infrared BGA Rework Station & Thermal Cam"
+        },
+        {
+          "label": "Testing",
+          "value": "Full 4-hour burn-in stress test"
+        }
       ],
       "turnaround": "24 to 48 Hours",
       "warranty": "90 Days Service Warranty",
@@ -156,7 +226,7 @@
       "originalPrice": "₹3,500",
       "priceUnit": "starting",
       "badge": "Same Day",
-      "image": "/assets/screen-replacement.svg",
+      "image": "/assets/real/desktop-monitor.jpg",
       "shortDescription": "Genuine OEM LED/IPS displays for Dell, HP, Lenovo, ASUS, Acer & MacBook. Free fitting in 60 minutes.",
       "fullDescription": "Cracked screen, horizontal lines, flickering display, or black screen? We maintain stock of 11.6\", 14.0\", 15.6\", and 16.0\" HD, Full HD (1080p), 144Hz gaming panels, and slim 30-pin/40-pin connectors. Replaced right in front of you.",
       "features": [
@@ -168,10 +238,22 @@
         "Zero dead pixel guarantee"
       ],
       "specs": [
-        { "label": "Turnaround", "value": "30 to 60 Minutes" },
-        { "label": "Fitting Charge", "value": "FREE with Screen Purchase" },
-        { "label": "Brands Supported", "value": "Dell, HP, Lenovo, Acer, ASUS, Apple" },
-        { "label": "Warranty", "value": "6 Months Replacement Warranty" }
+        {
+          "label": "Turnaround",
+          "value": "30 to 60 Minutes"
+        },
+        {
+          "label": "Fitting Charge",
+          "value": "FREE with Screen Purchase"
+        },
+        {
+          "label": "Brands Supported",
+          "value": "Dell, HP, Lenovo, Acer, ASUS, Apple"
+        },
+        {
+          "label": "Warranty",
+          "value": "6 Months Replacement Warranty"
+        }
       ],
       "turnaround": "Fitted in 30-60 Minutes",
       "warranty": "6 Months Warranty",
@@ -185,7 +267,7 @@
       "originalPrice": "₹2,200",
       "priceUnit": "starting",
       "badge": "Popular",
-      "image": "/assets/ssd-ram-upgrade.svg",
+      "image": "/assets/real/ssd-nvme.jpg",
       "shortDescription": "Transform slow laptops into lightning-fast machines. Boot in 10 seconds with NVMe SSD and RAM expansion.",
       "fullDescription": "Is your laptop hanging, freezing, or taking 5 minutes to start? Upgrading your mechanical hard drive to a solid-state drive (SSD) speeds up boot times and multitasking by up to 10x. We clone your existing Windows, apps, and files so you lose nothing.",
       "features": [
@@ -197,10 +279,22 @@
         "Noticeable 10x speed boost immediately"
       ],
       "specs": [
-        { "label": "Installation Time", "value": "Under 2 Hours" },
-        { "label": "Data Safety", "value": "100% Intact Cloning" },
-        { "label": "SSD Warranty", "value": "3 to 5 Years Brand Warranty" },
-        { "label": "Complimentary", "value": "Thermal Paste Cleaning" }
+        {
+          "label": "Installation Time",
+          "value": "Under 2 Hours"
+        },
+        {
+          "label": "Data Safety",
+          "value": "100% Intact Cloning"
+        },
+        {
+          "label": "SSD Warranty",
+          "value": "3 to 5 Years Brand Warranty"
+        },
+        {
+          "label": "Complimentary",
+          "value": "Thermal Paste Cleaning"
+        }
       ],
       "turnaround": "Done in 1-2 Hours",
       "warranty": "3-5 Years Brand Warranty",
@@ -208,13 +302,13 @@
     },
     {
       "id": "cctv-camera-security-kit",
-      "name": "Hikvision & CP Plus CCTV Surveillance Setup",
+      "name": "Prama & CP Plus CCTV Surveillance Setup",
       "category": "CCTV & Security",
       "price": "₹12,999",
       "originalPrice": "₹15,500",
       "priceUnit": "4-cam complete kit",
       "badge": "Special Offer",
-      "image": "/assets/cctv-system.svg",
+      "image": "/assets/real/cpplus-cctv.jpg",
       "shortDescription": "Complete 4-Camera HD / IP security system with DVR/NVR, 1TB hard drive, night vision, and mobile live viewing.",
       "fullDescription": "Secure your home, shop, clinic, or warehouse in Ahmedabad. Package includes 2 indoor dome cameras, 2 weatherproof outdoor bullet cameras, 4-channel DVR/NVR, 1TB Seagate surveillance storage, power supply, and professional cabling with mobile app setup.",
       "features": [
@@ -226,10 +320,22 @@
         "Includes installation, cabling, and router networking"
       ],
       "specs": [
-        { "label": "Included Cameras", "value": "4 Full HD Cameras (Dome + Bullet)" },
-        { "label": "Recording Drive", "value": "1TB Surveillance Grade Hard Drive" },
-        { "label": "Brand", "value": "Hikvision / CP Plus Original" },
-        { "label": "Warranty", "value": "2 Years On-Site Brand Warranty" }
+        {
+          "label": "Included Cameras",
+          "value": "4 Full HD Cameras (Dome + Bullet)"
+        },
+        {
+          "label": "Recording Drive",
+          "value": "1TB Surveillance Grade Hard Drive"
+        },
+        {
+          "label": "Brand",
+          "value": "Prama / CP Plus Original"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 Years On-Site Brand Warranty"
+        }
       ],
       "turnaround": "Installation within 24 Hours",
       "warranty": "2 Years Brand Warranty",
@@ -243,7 +349,7 @@
       "originalPrice": "₹1,600",
       "priceUnit": "starting",
       "badge": "Genuine",
-      "image": "/assets/battery-charger.svg",
+      "image": "/assets/real/laptop-adapters.jpg",
       "shortDescription": "Long-lasting original and certified OEM batteries and fast-charging Type-C / barrel adapters with warranty.",
       "fullDescription": "Restore your laptop's mobility. If your laptop only works when plugged in, shuts down suddenly, or shows 'Service Battery', we provide 100% brand-compatible battery packs and surge-protected original power bricks.",
       "features": [
@@ -255,10 +361,22 @@
         "Immediate testing and health verification in shop"
       ],
       "specs": [
-        { "label": "Compatibility", "value": "All Major Laptop Brands & MacBooks" },
-        { "label": "Safety Standards", "value": "BIS Certified, Surge-Protected" },
-        { "label": "Warranty", "value": "6 to 12 Months Replacement Warranty" },
-        { "label": "Stock", "value": "Readily Available" }
+        {
+          "label": "Compatibility",
+          "value": "All Major Laptop Brands & MacBooks"
+        },
+        {
+          "label": "Safety Standards",
+          "value": "BIS Certified, Surge-Protected"
+        },
+        {
+          "label": "Warranty",
+          "value": "6 to 12 Months Replacement Warranty"
+        },
+        {
+          "label": "Stock",
+          "value": "Readily Available"
+        }
       ],
       "turnaround": "Instant Replacement",
       "warranty": "6-12 Months Warranty",
@@ -272,7 +390,7 @@
       "originalPrice": "₹2,500",
       "priceUnit": "starting",
       "badge": "Confidential",
-      "image": "/assets/data-recovery.svg",
+      "image": "/assets/data-recovery-hdd.jpg",
       "shortDescription": "Safely recover family photos, accounts tally data, work files from dropped, corrupted, or clicking hard disks.",
       "fullDescription": "Hard drive not detected, clicking sounds, formatted by mistake, or SSD raw partition? Do not panic and avoid running random recovery tools. We recover lost data using cleanroom procedures and hardware imaging with strict 100% data confidentiality.",
       "features": [
@@ -284,10 +402,22 @@
         "Confidentiality guaranteed (We do not view your personal files)"
       ],
       "specs": [
-        { "label": "Assessment", "value": "Free Initial Sector Analysis" },
-        { "label": "Supported Media", "value": "HDD, NVMe/SATA SSD, SD Card, Pen Drive" },
-        { "label": "Privacy", "value": "Strict 100% Confidentiality Policy" },
-        { "label": "Success Rate", "value": "Up to 95% on logical & firmware cases" }
+        {
+          "label": "Assessment",
+          "value": "Free Initial Sector Analysis"
+        },
+        {
+          "label": "Supported Media",
+          "value": "HDD, NVMe/SATA SSD, SD Card, Pen Drive"
+        },
+        {
+          "label": "Privacy",
+          "value": "Strict 100% Confidentiality Policy"
+        },
+        {
+          "label": "Success Rate",
+          "value": "Up to 95% on logical & firmware cases"
+        }
       ],
       "turnaround": "24 to 72 Hours",
       "warranty": "Verified Data Guarantee",
@@ -301,7 +431,7 @@
       "originalPrice": "₹5,000",
       "priceUnit": "per workstation/yr",
       "badge": "B2B Solutions",
-      "image": "/assets/amc-service.svg",
+      "image": "/assets/real/tplink-networking.jpg",
       "shortDescription": "Hassle-free quarterly servicing, antivirus security, network maintenance, and rapid 2-hour on-site breakdown support.",
       "fullDescription": "Keep your business running without costly downtime. Designed for clinics, chartered accountants, legal firms, schools, and offices in Ahmedabad. Includes regular preventive maintenance, printer/scanner sharing, Wi-Fi optimization, and remote helpdesk.",
       "features": [
@@ -313,10 +443,22 @@
         "Special discounted rates on all hardware replacements"
       ],
       "specs": [
-        { "label": "Coverage Area", "value": "Ahmedabad (Sola, SG Highway, Thaltej, etc.)" },
-        { "label": "Response Time", "value": "Remote in 15 mins, On-site under 2 hrs" },
-        { "label": "Contract Term", "value": "Annual (Renewable)" },
-        { "label": "Minimum Units", "value": "3 Systems and above" }
+        {
+          "label": "Coverage Area",
+          "value": "Ahmedabad (Sola, SG Highway, Thaltej, etc.)"
+        },
+        {
+          "label": "Response Time",
+          "value": "Remote in 15 mins, On-site under 2 hrs"
+        },
+        {
+          "label": "Contract Term",
+          "value": "Annual (Renewable)"
+        },
+        {
+          "label": "Minimum Units",
+          "value": "3 Systems and above"
+        }
       ],
       "turnaround": "Dedicated Account Manager",
       "warranty": "Year-round Support",
@@ -330,7 +472,7 @@
       "originalPrice": "₹650",
       "priceUnit": "starting",
       "badge": "In Stock",
-      "image": "/assets/peripherals.svg",
+      "image": "/assets/real/wireless-mice.jpg",
       "shortDescription": "Logitech wireless keyboards, high-DPI mice, TP-Link dual-band routers, HDMI/VGA cables, and laptop backpacks.",
       "fullDescription": "A complete inventory of essential accessories for work and home setups. High-quality cables, USB hubs, gaming headsets, ergonomic stands, power extensions, and Wi-Fi range extenders from reputable brands.",
       "features": [
@@ -342,13 +484,138 @@
         "Gaming mousepads and USB condenser microphones"
       ],
       "specs": [
-        { "label": "Brands", "value": "Logitech, TP-Link, HP, Dell, Zebronics" },
-        { "label": "Warranty", "value": "1 to 3 Years Brand Warranty" },
-        { "label": "Availability", "value": "In-Store Pickup / Local Delivery" }
+        {
+          "label": "Brands",
+          "value": "Logitech, TP-Link, HP, Dell, Zebronics"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 to 3 Years Brand Warranty"
+        },
+        {
+          "label": "Availability",
+          "value": "In-Store Pickup / Local Delivery"
+        }
       ],
       "turnaround": "Immediate in Shop",
       "warranty": "1-3 Years Brand Warranty",
       "whatsappMessage": "Hello GS IT Solutions, I want to inquire about computer accessories/routers. Please share your available catalog."
+    },
+    {
+      "id": "printer-sales-repair",
+      "name": "Printers & InkTank Solutions (HP / Canon / Epson)",
+      "category": "Peripherals & Accessories",
+      "price": "",
+      "badge": "Office Essential",
+      "image": "/assets/real/hp-printer.jpg",
+      "shortDescription": "HP Smart Tank, Canon & LaserJet printers with Wi-Fi sharing, genuine ink & same-day servicing.",
+      "fullDescription": "Complete printer sales, network installation, and chip/mechanical repair for homes, clinics, and offices. We handle printhead cleaning, roller replacement, Wi-Fi setup, and genuine ink/toner refills.",
+      "features": [
+        "HP Smart Tank, InkTank & LaserJet models",
+        "Wireless & multi-PC office printer sharing",
+        "Printhead cleaning, paper jam & fuser repair",
+        "Genuine ink bottles & toner cartridges"
+      ],
+      "specs": [
+        {
+          "label": "Brands",
+          "value": "HP, Canon, Epson, Brother"
+        },
+        {
+          "label": "Connectivity",
+          "value": "USB, Wi-Fi, LAN Network"
+        }
+      ],
+      "warranty": "Brand & Service Warranty",
+      "turnaround": "Same-Day Servicing",
+      "whatsappMessage": "Hello GS IT Solutions, I want details for Printer sales/repair service."
+    },
+    {
+      "id": "vdp-video-door-phone",
+      "name": "Video Door Phone (VDP) & Smart Intercom Kit",
+      "category": "CCTV & Security",
+      "price": "",
+      "badge": "Smart Entry",
+      "image": "/assets/real/vdp-system.jpg",
+      "shortDescription": "7-inch HD touchscreen indoor monitor with night-vision outdoor camera doorbell & RFID unlock.",
+      "fullDescription": "Secure your home, bungalow, apartment, or clinic entrance with HD Video Door Phone systems featuring two-way audio, infrared night vision, and electric lock / RFID card integration.",
+      "features": [
+        "7-inch HD touchscreen indoor monitor",
+        "Two-way audio & clear night-vision camera",
+        "Electric door lock & RFID keycard integration",
+        "Multi-apartment & villa intercom wiring"
+      ],
+      "specs": [
+        {
+          "label": "Display",
+          "value": "7-inch HD Color Touchscreen"
+        },
+        {
+          "label": "Access",
+          "value": "Two-Way Audio + RFID Unlock"
+        }
+      ],
+      "warranty": "1–2 Year Product Warranty",
+      "turnaround": "Same-Day Installation",
+      "whatsappMessage": "Hello GS IT Solutions, I am interested in Video Door Phone (VDP) installation."
+    },
+    {
+      "id": "biometric-attendance-machine",
+      "name": "Biometric Attendance & Access Terminal (ZKTeco / eSSL)",
+      "category": "CCTV & Security",
+      "price": "",
+      "badge": "Office Automation",
+      "image": "/assets/real/attendance-machine.jpg",
+      "shortDescription": "Fingerprint, RFID & face-recognition attendance terminals with shift & payroll report software.",
+      "fullDescription": "Track employee attendance accurately with high-speed optical fingerprint and RFID terminals. Includes complete PC software installation, LAN/Wi-Fi sync, and automated Excel/payroll exports.",
+      "features": [
+        "High-speed optical fingerprint & RFID reader",
+        "LAN, Wi-Fi & USB attendance log sync",
+        "Automated shift, overtime & payroll reports",
+        "Door access control lock integration"
+      ],
+      "specs": [
+        {
+          "label": "Brands",
+          "value": "ZKTeco, eSSL, Matrix"
+        },
+        {
+          "label": "Sync",
+          "value": "TCP/IP LAN, Wi-Fi, USB"
+        }
+      ],
+      "warranty": "1-Year Manufacturer Warranty",
+      "turnaround": "Same-Day Setup & Training",
+      "whatsappMessage": "Hello GS IT Solutions, I need a Biometric Attendance Machine for our office."
+    },
+    {
+      "id": "automated-boom-barrier",
+      "name": "Automated Vehicle Boom Barrier System",
+      "category": "CCTV & Security",
+      "price": "",
+      "badge": "Gate Automation",
+      "image": "/assets/real/boom-barrier.jpg",
+      "shortDescription": "Heavy-duty automatic entry boom barriers with RFID/FASTag reader, remote & safety loop sensors.",
+      "fullDescription": "Reliable perimeter gate automation for residential societies, commercial complexes, factories, and parking lots. Supports 3m–6m arms, remote control, RFID/FASTag access, and anti-crush safety sensors.",
+      "features": [
+        "3m to 6m heavy-duty reflective boom arm",
+        "Remote, push-button & RFID/FASTag access",
+        "Anti-crush safety sensor & manual release",
+        "Weatherproof motor for 24/7 continuous duty"
+      ],
+      "specs": [
+        {
+          "label": "Boom Length",
+          "value": "3m / 4.5m / 6m Telescopic"
+        },
+        {
+          "label": "Control",
+          "value": "Remote, Push Button, RFID/FASTag"
+        }
+      ],
+      "warranty": "On-Site Service & Warranty",
+      "turnaround": "Site Survey & Installation",
+      "whatsappMessage": "Hello GS IT Solutions, I want a quote for an Automated Boom Barrier installation."
     }
   ],
   "offers": [
@@ -385,8 +652,8 @@
   ],
   "about": {
     "title": "Ahmedabad's Reliable IT Hardware & Repair Hub",
-    "subtitle": "Serving Science City Road, Sola, and greater Ahmedabad with transparent pricing and certified technical expertise.",
-    "story": "Founded in 2018 in Sola, Ahmedabad, GS IT SOLUTIONS started with a single promise: providing honest, chip-level computer repairs and verified hardware without hidden charges. Over the past 8 years, we have repaired over 4,500 laptops, assembled hundreds of customized PCs, and secured dozens of local businesses with modern CCTV surveillance systems.",
+    "subtitle": "Serving Science City, Ahmedabad with certified technical expertise.",
+    "story": "Founded in 2018 in Science City, Ahmedabad, GS IT SOLUTIONS started with a single promise: providing honest, chip-level computer repairs and verified hardware without hidden charges. Over the past 8 years, we have served thousands of customers, assembled custom PCs, and secured local businesses with modern CCTV and automation systems.",
     "points": [
       {
         "title": "Chip-Level Technicians",
@@ -408,35 +675,43 @@
   },
   "testimonials": [
     {
-      "quote": "My Dell Inspiron laptop screen broke when my kid dropped it. Visited GS IT Solutions at Sundaram Bunglows, Science City Road and got a new original screen installed in just 45 minutes! Honest pricing and courteous service.",
-      "name": "Hardik Patel",
-      "location": "Science City Road, Ahmedabad",
+      "quote": "Good service and support for all cctv products and laptop and computer",
+      "name": "krunal parmar",
+      "location": "Verified Google Review",
       "rating": 5,
-      "service": "Screen Replacement",
-      "date": "2 weeks ago"
+      "service": "CCTV & Laptop Support",
+      "date": "2 months ago"
     },
     {
-      "quote": "Installed a 4-camera Hikvision CCTV system for our dental clinic in Sola. The night vision is crystal clear, and the mobile app setup took just 10 minutes. Highly recommended for commercial security.",
-      "name": "Dr. Nirav Shah",
-      "location": "Sola, Ahmedabad",
+      "quote": "This was good experience to Shop here better price and good people to talk to",
+      "name": "Dabhi Sumit",
+      "location": "Verified Google Review",
       "rating": 5,
-      "service": "CCTV Surveillance Kit",
-      "date": "1 month ago"
+      "service": "IT Hardware & Shop",
+      "date": "5 months ago"
     },
     {
-      "quote": "Bought two refurbished Lenovo ThinkPads for our accounting firm. They look and run like brand new laptops, with genuine Windows and great battery life. Saved almost ₹50,000 compared to buying new.",
-      "name": "CA Rajesh Mehta",
-      "location": "Bodakdev, Ahmedabad",
+      "quote": "Excellent and fast work with reasonable price fully satisfy with his service",
+      "name": "Bhavesh Dabhi",
+      "location": "Local Guide · Verified Google Review",
       "rating": 5,
-      "service": "Refurbished Laptops",
-      "date": "3 weeks ago"
+      "service": "Fast IT Service",
+      "date": "2 months ago"
     },
     {
-      "quote": "My gaming laptop had a liquid spillage and wouldn't power on. Official service center quoted ₹28,000 for full motherboard replacement. GS IT Solutions fixed it at chip level for just ₹3,200! Genuine life saver.",
-      "name": "Karan Joshi",
-      "location": "Gujarat University Area",
+      "quote": "Great service & service gurentee highly recommended",
+      "name": "dhruv patel",
+      "location": "Verified Google Review",
       "rating": 5,
-      "service": "Motherboard Repair",
+      "service": "Service Guarantee",
+      "date": "3 months ago"
+    },
+    {
+      "quote": "Excellent place to service laptop and very impressive the way they are working",
+      "name": "NIMESH PRAJAPATI",
+      "location": "Verified Google Review",
+      "rating": 5,
+      "service": "Laptop Service",
       "date": "2 months ago"
     }
   ],
@@ -459,11 +734,11 @@
     },
     {
       "q": "Can you visit our office or clinic in Ahmedabad for CCTV or computer service?",
-      "a": "Yes. We offer on-site visits for CCTV installations, networking setups, and corporate IT AMC maintenance across Sola, Science City Road, SG Highway, Thaltej, Gota, and surrounding Ahmedabad areas."
+      "a": "Yes. We offer on-site visits for CCTV installations, networking setups, and corporate IT AMC maintenance across Science City, Ahmedabad and surrounding areas."
     },
     {
       "q": "Where is your physical shop located?",
-      "a": "We are located at FF-5, Block-B, SUNDARAM BUNGLOWS, Science City Rd, opp. ASTMANGAL MAHADEV MANDIR, Sola, Ahmedabad, Gujarat 380060."
+      "a": "We are located at Science City, Ahmedabad."
     }
   ]
 }

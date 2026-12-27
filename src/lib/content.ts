@@ -393,12 +393,12 @@ export const legal = {
     ["Information we collect", "We collect the details you submit in our contact and inquiry forms (name, email, message) and, with your consent, anonymous analytics about how our website is used."],
     ["How we use it", "We use your details strictly to respond to your technical hardware inquiries, service quotes, and support requests. We do not sell or share personal information with third parties."],
     ["Cookies", "Strictly necessary cookies are always on. Analytics and preference cookies are only set if you opt in. You can change your choice at any time using the Cookie settings link in the footer."],
-    ["Contact", "Questions? Email info@gsitsolutions.in or visit our shop at FF-5, Block-B, Sundaram Bunglows, Science City Rd, Sola, Ahmedabad."],
+    ["Contact", "Questions? Email gsitsolutions99@gmail.com or visit our shop at Science City, Ahmedabad."],
   ],
   terms: [
     ["Overview", "These Terms of Service govern your use of the GS IT SOLUTIONS website. By accessing or browsing this site, you agree to these terms."],
-    ["Use of the site", "You may browse this site for lawful purposes. All product specifications, prices, turnaround times, and warranty terms reflect our shop policies in Sola, Ahmedabad and are subject to component availability."],
+    ["Use of the site", "You may browse this site for lawful purposes. All product specifications, turnaround times, and warranty terms reflect our shop policies in Science City, Ahmedabad and are subject to component availability."],
     ["Service Estimates", "Repair estimates and diagnostic timelines provided on the website or via WhatsApp are based on initial inspections and may be refined upon physical board evaluation."],
-    ["Contact", "Questions? Email info@gsitsolutions.in or call +91 83200 99540."],
+    ["Contact", "Questions? Email gsitsolutions99@gmail.com or call +91 99986 20730."],
   ],
 } as const;
